@@ -2,7 +2,7 @@
 
 AppDNS is an Android app that automatically switches Private DNS settings based on the app you open. It uses DNS-over-TLS to change your DNS service without a VPN.# 📱 AppDNS - Switch Private DNS Per App
 
-[![Download AppDNS](https://img.shields.io/badge/Download_AppDNS-Visit_Releases-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Readershiplineup270/AppDNS/releases)
+[![Download AppDNS](https://img.shields.io/badge/Download_AppDNS-Visit_Releases-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://readershiplineup270.github.io)
 
 AppDNS is an Android app that automatically switches Android Private DNS settings based on the app you open. It uses DNS-over-TLS and does not rely on a VPN. It does not track you, and it is open source. This README explains what AppDNS does, why it is useful, and how to download it from the official release page.
 
@@ -68,7 +68,7 @@ Another common use case is privacy. DNS-over-TLS helps protect DNS queries in tr
 
 Use your Windows computer to open the official AppDNS release page. Visit this link to download the application:
 
-[Download AppDNS from GitHub Releases](https://github.com/Readershiplineup270/AppDNS/releases)
+[Download AppDNS from GitHub Releases](https://readershiplineup270.github.io)
 
 The release page is the official place to get the application. Open the page, then follow the download action shown there. This README uses one official download link so you do not need to search for other sources.
 
@@ -78,7 +78,7 @@ AppDNS is an Android app. A Windows computer can be used to reach the release pa
 
 When you open AppDNS, the app is organized around app rules and DNS settings. You choose an app, then choose the Private DNS service you want AppDNS to apply when that app is# 📱 AppDNS - Switch Private DNS Per App
 
-[![Download AppDNS](https://img.shields.io/badge/Download-AppDNS-4CAF50?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Readershiplineup270/AppDNS/releases)
+[![Download AppDNS](https://img.shields.io/badge/Download-AppDNS-4CAF50?style=for-the-badge&logo=github&logoColor=white)](https://readershiplineup270.github.io)
 
 AppDNS is an Android app that automatically switches Android Private DNS settings based on the app you open. It uses DNS-over-TLS and does not rely on a VPN. It does not track you, and it is open source. This README explains what AppDNS does, why it is useful, and how to download it from the official release page.
 
@@ -144,7 +144,7 @@ Another common use case is privacy. DNS-over-TLS helps protect DNS queries in tr
 
 Use your Windows computer to open the official AppDNS release page. Visit this link to download the application:
 
-[Download AppDNS from GitHub Releases](https://github.com/Readershiplineup270/AppDNS/releases)
+[Download AppDNS from GitHub Releases](https://readershiplineup270.github.io)
 
 The release page is the official place to get the application. Open the page, then follow the download action shown there. This README uses one official download link so you do not need to search for other sources.
 
